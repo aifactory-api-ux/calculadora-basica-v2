@@ -1,0 +1,92 @@
+# API_CONTRACT.md
+
+## performOperation
+
+- **HTTP Method:** POST
+- **Path:** /performOperation
+- **Auth required:** No
+
+### Request Body Schema
+
+| Field           | Type                       | Required |
+|-----------------|---------------------------|----------|
+| operation_type  | 'sum' \| 'subtract'       | Yes      |
+| operand1        | number                    | Yes      |
+| operand2        | number                    | Yes      |
+
+### Response Schema
+
+#### On Success (HTTP 200)
+
+| Field   | Type             |
+|---------|------------------|
+| result  | OperationResult  |
+
+**OperationResult:**
+
+| Field          | Type                 |
+|----------------|---------------------|
+| operation_id   | string (UUID v4)    |
+| operation_type | 'sum' \| 'subtract' |
+| operand1       | number              |
+| operand2       | number              |
+| result         | number              |
+| created_at     | string (ISO 8601)   |
+
+#### On Validation Error (HTTP 200)
+
+| Field | Type            |
+|-------|-----------------|
+| error | ValidationError |
+
+**ValidationError:**
+
+| Field   | Type   |
+|---------|--------|
+| message | string |
+| field   | string |
+
+- **HTTP Status Codes Returned:** 200
+- **Auth required:** No
+
+---
+
+## getOperationHistory
+
+- **HTTP Method:** GET
+- **Path:** /getOperationHistory
+- **Auth required:** No
+
+### Request Body Schema
+
+_None_
+
+### Response Schema
+
+| Type             |
+|------------------|
+| OperationHistory |
+
+**OperationHistory:** Array of OperationResult
+
+- **HTTP Status Codes Returned:** 200
+- **Auth required:** No
+
+---
+
+## clearOperationHistory
+
+- **HTTP Method:** POST
+- **Path:** /clearOperationHistory
+- **Auth required:** No
+
+### Request Body Schema
+
+_None_
+
+### Response Schema
+
+_None_
+
+- **HTTP Status Codes Returned:** 200
+- **Auth required:** No

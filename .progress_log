@@ -1,0 +1,110 @@
+{
+  "project_id": "c20f8741-f126-46a6-9cdd-723d3a0f91ff",
+  "project_name": "Calculadora Basica v2",
+  "goal": "Implementar el proyecto: Calculadora Basica v2\n\nVisión: El proyecto busca desarrollar una calculadora super básica, centrada exclusivamente en las operaciones de suma y resta. Esta iniciativa surge de la necesidad de una herramienta simple y sin complejidades para realizar cálculos aritméticos funda",
+  "last_updated": "2026-04-15T19:34:24.110355Z",
+  "total_items": 7,
+  "completed_count": 7,
+  "status": "completed",
+  "current_item_index": 7,
+  "spec_file": "SPEC.md",
+  "plan_file": "DEVELOPMENT_PLAN.md",
+  "contract_manifest_available": true,
+  "all_files_created": [
+    "frontend/src/validators/OperationValidator.js",
+    "frontend/src/logic/OperationLogic.js",
+    "frontend/src/formatters/ResultFormatter.js",
+    "frontend/src/state/useCalculatorState.js",
+    "frontend/src/controllers/CalculatorController.js",
+    "frontend/src/history/OperationHistory.js",
+    "frontend/src/utils/uuid.js",
+    "frontend/src/components/Calculator.js",
+    "frontend/src/components/ErrorMessage.js",
+    "frontend/src/main.js",
+    "frontend/index.html",
+    "frontend/styles/main.css",
+    "README.md",
+    "run.sh",
+    "Dockerfile",
+    "docker-compose.yml",
+    "frontend/src/components/History.js",
+    ".gitignore"
+  ],
+  "items": [
+    {
+      "item_number": 1,
+      "title": "Foundation — shared types, interfaces, config, and utilities",
+      "wave": 1,
+      "files_created": [
+        "frontend/src/validators/OperationValidator.js",
+        "frontend/src/logic/OperationLogic.js",
+        "frontend/src/formatters/ResultFormatter.js"
+      ],
+      "completed_at": "2026-04-15T19:32:17.070462Z"
+    },
+    {
+      "item_number": 2,
+      "title": "State Management & Controller",
+      "wave": 2,
+      "files_created": [
+        "frontend/src/state/useCalculatorState.js",
+        "frontend/src/controllers/CalculatorController.js",
+        "frontend/src/history/OperationHistory.js",
+        "frontend/src/utils/uuid.js"
+      ],
+      "completed_at": "2026-04-15T19:32:46.782029Z"
+    },
+    {
+      "item_number": 3,
+      "title": "UI Components",
+      "wave": 3,
+      "files_created": [
+        "frontend/src/components/Calculator.js",
+        "frontend/src/components/ErrorMessage.js"
+      ],
+      "completed_at": "2026-04-15T19:33:06.361895Z"
+    },
+    {
+      "item_number": 4,
+      "title": "Application Entry Point & Styling",
+      "wave": 4,
+      "files_created": [
+        "frontend/src/main.js",
+        "frontend/index.html",
+        "frontend/styles/main.css"
+      ],
+      "completed_at": "2026-04-15T19:33:42.014790Z"
+    },
+    {
+      "item_number": 5,
+      "title": "Infrastructure & Documentation",
+      "wave": 5,
+      "files_created": [
+        "README.md",
+        "run.sh"
+      ],
+      "completed_at": "2026-04-15T19:34:00.380294Z"
+    },
+    {
+      "item_number": 6,
+      "title": "Recovery Attempt 1/2: Fix Missing/Defective Files",
+      "wave": 1,
+      "files_created": [
+        "Dockerfile",
+        "docker-compose.yml",
+        "frontend/src/main.js",
+        "frontend/src/components/History.js"
+      ],
+      "completed_at": "2026-04-15T19:34:15.832903Z"
+    },
+    {
+      "item_number": 7,
+      "title": "Recovery Attempt 2/2: Fix Missing/Defective Files",
+      "wave": 1,
+      "files_created": [
+        ".gitignore"
+      ],
+      "completed_at": "2026-04-15T19:34:24.110355Z"
+    }
+  ]
+}
